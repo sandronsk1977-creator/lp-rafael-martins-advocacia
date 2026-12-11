@@ -178,7 +178,7 @@ html.js:not(.sem-entrada) .hero.entrou .hero__titulo .l > span { transform: none
   .hero { height: auto; min-height: 100svh; display: flex; }
   .hero__palco { position: relative; inset: auto; display: flex; flex-direction: column; width: 100%; min-height: 100svh; padding: 94px 20px 22px; }
   .hero__fundo, .hero__sombra, .hero__veu { inset: 0; }
-  .hero__fundo { top: 76px; }
+  .hero__fundo { top: 120px; }
   .hero__fundo img { object-fit: contain; object-position: center top; }
   .hero__sombra {
     background:
