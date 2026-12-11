@@ -176,16 +176,11 @@ html.js:not(.sem-entrada) .hero.entrou .hero__titulo .l > span { transform: none
 /* ── celular: uma coluna; o título em cima, as áreas e o cartão no pé ── */
 @media (max-width: 899px) {
   .hero { height: auto; min-height: 100svh; display: flex; }
-  .hero__palco { position: relative; inset: auto; display: flex; flex-direction: column; width: 100%; min-height: 100svh; padding: 94px 20px 22px; }
-  .hero__fundo, .hero__sombra, .hero__veu { inset: 0; }
-  .hero__fundo { top: 120px; }
-  .hero__fundo img { object-fit: contain; object-position: center top; }
-  .hero__sombra {
-    background:
-      linear-gradient(180deg, rgb(var(--noite-rgb) / 0.86) 0%, rgb(var(--noite-rgb) / 0.62) 42%, rgb(var(--noite-rgb) / 0.3) 64%, rgb(var(--noite-rgb) / 0.82) 100%),
-      rgb(var(--noite-rgb) / 0.2);
-  }
-  .hero__cima, .hero__lado, .hero__areas, .hero__socio { position: relative; left: auto; right: auto; top: auto; bottom: auto; width: auto; max-width: none; }
+  .hero__palco { position: relative; inset: auto; display: flex; flex-direction: column; width: 100%; min-height: 100svh; padding: 86px 20px 22px; }
+  .hero__fundo { position: relative; inset: auto; width: calc(100% + 40px); margin: 0 -20px 14px; height: auto; }
+  .hero__fundo img { width: 100%; height: auto; display: block; object-fit: contain; object-position: center top; }
+  .hero__sombra { display: none; }
+  .hero__veu { inset: 0; }.hero__cima, .hero__lado, .hero__areas, .hero__socio { position: relative; left: auto; right: auto; top: auto; bottom: auto; width: auto; max-width: none; }
   .hero__rotulo { font-size: 11px; letter-spacing: 0.32em; }
   .hero__titulo { display: none; }
   .hero__lado { margin-top: 20px; }
