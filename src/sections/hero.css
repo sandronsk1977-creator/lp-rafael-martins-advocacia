@@ -13,7 +13,7 @@
 .hero.coberto .hero__palco { visibility: hidden; }
 
 .hero__fundo { position: absolute; inset: 0; }
-.hero__fundo img { width: 100%; height: 100%; object-fit: cover; object-position: 60% 0%; }
+.hero__fundo img { width: 100%; height: 100%; object-fit: cover; object-position: 35% 0%; }
 /* a sombra que deixa o texto legível: escura à esquerda (título), no alto (topo) e no pé (áreas e cartão) */
 .hero__sombra {
   position: absolute;
