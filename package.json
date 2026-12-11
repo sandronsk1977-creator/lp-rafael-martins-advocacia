@@ -1,0 +1,19 @@
+{
+  "name": "lp-rafa",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/red-hat-display": "5.2.8",
+    "@fontsource-variable/red-hat-text": "5.2.8",
+    "lenis": "1.1.20"
+  },
+  "devDependencies": {
+    "vite": "6.2.1"
+  }
+}
