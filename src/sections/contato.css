@@ -87,6 +87,7 @@
 .contato__endereco { display: flex; align-items: flex-start; gap: calc(12 * var(--su)); margin-top: calc(22 * var(--su)); font-size: var(--t-menor); line-height: 1.4; color: var(--tinta); }
 .contato__endereco .ic { margin-top: calc(1 * var(--su)); }
 .contato__endereco strong { display: block; font-weight: 500; }
+.contato__endereco span > span { display: block; margin-top: calc(4 * var(--su)); }
 .contato__endereco small { display: block; margin-top: calc(8 * var(--su)); font-size: calc(14 * var(--su)); color: var(--fg-2); }
 .botao--suave { --bt-bg: var(--papel-3); --bt-fg: var(--tinta); }
 .contato__mapa { margin-top: calc(24 * var(--su)); height: calc(48 * var(--su)); padding: 0 calc(18 * var(--su)) 0 calc(18 * var(--su)); gap: calc(12 * var(--su)); font-size: calc(15 * var(--su)); }
