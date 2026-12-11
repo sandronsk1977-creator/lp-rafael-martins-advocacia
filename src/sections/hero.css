@@ -40,7 +40,7 @@
 .hero__titulo .apagado { color: rgb(var(--claro-rgb) / 0.56); }
 
 /* ── a frase da área e os passos ── */
-.hero__lado { position: absolute; right: var(--m); top: calc(320 * var(--u)); width: calc(268 * var(--u)); text-align: right; }
+.hero__lado { position: absolute; left: var(--m); top: calc(420 * var(--u)); width: calc(268 * var(--u)); }
 .hero__falas { display: grid; }
 .hero__fala {
   grid-area: 1 / 1;
