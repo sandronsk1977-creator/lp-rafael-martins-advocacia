@@ -134,7 +134,6 @@ html.js:not(.sem-entrada) .topo.entrou.assentado { transition: transform 0.6s va
 @media (max-width: 899px) {
   .topo { --alt: 44px; padding: 12px calc(var(--m) - 1px) 0; padding-right: calc(var(--m) - 1px); }
   .topo__cta { display: none; }
-  .topo__tour { display: none; }
   .marca { gap: 10px; min-height: 44px; }
   .marca__selo { width: 42px; height: 42px; }
   .marca__nome { gap: 5px; }
