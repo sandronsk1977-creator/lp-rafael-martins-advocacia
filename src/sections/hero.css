@@ -188,7 +188,7 @@ html.js:not(.sem-entrada) .hero.entrou .hero__titulo .l > span { transform: none
   .hero__cima, .hero__lado, .hero__areas, .hero__socio { position: relative; left: auto; right: auto; top: auto; bottom: auto; width: auto; max-width: none; }
   .hero__rotulo { font-size: 11px; letter-spacing: 0.32em; }
   .hero__titulo { display: none; }
-  .hero__lado { margin-top: 20px; }
+  .hero__lado { display: none; }
   .hero__fala { font-size: 16.5px; line-height: 1.42; max-width: 21em; }
   .hero__passos { margin-top: 20px; max-width: 250px; font-size: 13.5px; }
   .hero__vira { width: 40px; height: 40px; margin: 0 -12px; }
