@@ -3,7 +3,7 @@
 .equipe { padding-top: 0; }
 .equipe__grade { min-height: calc(700 * var(--su)); padding-top: calc(118 * var(--su)); }
 .equipe__agua { left: calc(50% - 300 * var(--su)); top: calc(24 * var(--su)); }
-.equipe__foto { left: 55.5%; height: calc(720 * var(--su)); background: transparent; }
+.equipe__foto.bandeira, .equipe__foto { left: 55.5%; height: calc(720 * var(--su)); background: transparent; border-radius: var(--r-foto); }
 .equipe__foto > img { top: 0; height: 100%; object-fit: contain; object-position: center top; }
 .equipe__texto { position: relative; z-index: 1; width: 48%; }
 .equipe .titulo { margin-bottom: calc(30 * var(--su)); }
@@ -33,7 +33,7 @@
   .equipe { padding-top: 0; }
   .equipe__grade { display: flex; flex-direction: column; min-height: 0; padding-top: 0; }
   .equipe__agua { display: none; }
-  .equipe__foto { position: relative; left: auto; right: auto; height: auto; margin: 0 calc(-1 * var(--ms)) 0 calc(48 * var(--su)); }
+  .equipe__foto.bandeira, .equipe__foto { position: relative; left: auto; right: auto; height: auto; margin: 0 calc(-1 * var(--ms)) 0 calc(48 * var(--su)); border-radius: var(--r-foto); }
   .equipe__foto > img { position: relative; top: auto; left: auto; width: 100%; height: auto; object-fit: contain; object-position: center top; }
   .equipe__texto { order: 3; width: auto; margin-top: calc(44 * var(--su)); }
   .equipe .titulo { margin-bottom: calc(22 * var(--su)); }

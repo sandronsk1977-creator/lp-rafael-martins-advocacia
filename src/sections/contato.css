@@ -69,7 +69,7 @@
 
 /* ── a foto e o endereço ── */
 .contato__lado { position: relative; }
-.contato__foto { height: auto; margin-right: calc(-1 * var(--sangra)); border-radius: 0 0 0 var(--r-foto); background: transparent; }
+.contato__foto { height: auto; margin-right: calc(-1 * var(--sangra)); border-radius: var(--r-foto); background: transparent; }
 .contato__foto > img { position: relative; top: auto; left: auto; width: 100%; height: auto; object-fit: contain; object-position: center top; }
 .contato__local {
   position: relative;
@@ -88,6 +88,9 @@
 .contato__endereco .ic { margin-top: calc(1 * var(--su)); }
 .contato__endereco strong { display: block; font-weight: 500; }
 .contato__endereco span > span { display: block; margin-top: calc(4 * var(--su)); }
+.contato__horario { display: flex !important; align-items: center; gap: 8px; }
+.contato__horario-ic { width: 18px; height: 18px; flex: none; color: var(--metal, #c19b6c); animation: horario-pulse 1.8s ease-in-out infinite; }
+@keyframes horario-pulse { 0%,100% { transform: scale(1); opacity: .55; filter: drop-shadow(0 0 0 rgba(193,155,108,0)); } 50% { transform: scale(1.18); opacity: 1; filter: drop-shadow(0 0 6px rgba(193,155,108,.55)); } }
 .contato__endereco small { display: block; margin-top: calc(8 * var(--su)); font-size: calc(14 * var(--su)); color: var(--fg-2); }
 .botao--suave { --bt-bg: var(--papel-3); --bt-fg: var(--tinta); }
 .contato__mapa { margin-top: calc(24 * var(--su)); height: calc(48 * var(--su)); padding: 0 calc(18 * var(--su)) 0 calc(18 * var(--su)); gap: calc(12 * var(--su)); font-size: calc(15 * var(--su)); }
@@ -116,7 +119,7 @@ html.js:not(.sem-entrada) .contato__local.visto .mapa__pino { opacity: 1; transf
   .contato__grade { display: flex; flex-direction: column; align-items: stretch; gap: 0; }
   .contato__agua { display: none; }
   .contato__lado { order: -1; display: contents; }
-  .contato__foto { order: -2; height: auto; margin: 0 calc(-1 * var(--ms)) 0 calc(48 * var(--su)); }
+  .contato__foto { order: -2; height: auto; margin: 0 calc(-1 * var(--ms)) 0 calc(48 * var(--su)); border-radius: var(--r-foto); }
   .contato__foto > img { position: relative; top: auto; left: auto; width: 100%; height: auto; object-fit: contain; }
   .contato__texto { order: -1; padding-top: calc(40 * var(--su)); }
   .contato .titulo { margin-bottom: calc(20 * var(--su)); }
