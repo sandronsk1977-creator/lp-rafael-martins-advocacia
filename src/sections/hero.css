@@ -80,12 +80,15 @@
 /* ── as áreas ── */
 .hero__areas {
   position: absolute;
-  left: var(--m);
+  left: 50%;
+  transform: translateX(-50%);
   bottom: calc(46 * var(--u));
   display: flex;
   flex-wrap: nowrap;
+  justify-content: center;
   gap: calc(10 * var(--u));
-  max-width: calc(100vw - (2 * var(--m)) - 360px);
+  width: max-content;
+  max-width: calc(100vw - (2 * var(--m)));
 }
 .chip {
   display: inline-grid;
@@ -175,6 +178,7 @@ html.js:not(.sem-entrada) .hero.entrou .hero__titulo .l > span { transform: none
   .hero { height: auto; min-height: 100svh; display: flex; }
   .hero__palco { position: relative; inset: auto; display: flex; flex-direction: column; width: 100%; min-height: 100svh; padding: 94px 20px 22px; }
   .hero__fundo, .hero__sombra, .hero__veu { inset: 0; }
+  .hero__fundo { top: 76px; }
   .hero__fundo img { object-fit: contain; object-position: center top; }
   .hero__sombra {
     background:
@@ -196,8 +200,15 @@ html.js:not(.sem-entrada) .hero.entrou .hero__titulo .l > span { transform: none
     margin: auto -20px 0;
     padding: 28px 20px 0;
     overflow-x: auto;
+    overflow-y: hidden;
     scrollbar-width: none;
     -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x proximity;
+    justify-content: flex-start;
+    width: auto;
+    max-width: none;
+    transform: none;
+    left: auto;
   }
   .hero__areas::-webkit-scrollbar { display: none; }
   .hero__areas li { flex: none; }
