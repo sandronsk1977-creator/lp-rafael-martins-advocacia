@@ -13,14 +13,14 @@
 .hero.coberto .hero__palco { visibility: hidden; }
 
 .hero__fundo { position: absolute; inset: 0; }
-.hero__fundo img { width: 100%; height: 100%; object-fit: cover; object-position: 60% 0%; }
+.hero__fundo img { width: 100%; height: 100%; object-fit: cover; object-position: 35% 0%; }
 /* a sombra que deixa o texto legível: escura à esquerda (título), no alto (topo) e no pé (áreas e cartão) */
 .hero__sombra {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgb(var(--noite-rgb) / 0.74) 0%, rgb(var(--noite-rgb) / 0.42) 34%, rgb(var(--noite-rgb) / 0) 60%),
-    linear-gradient(270deg, rgb(var(--noite-rgb) / 0.66) 0%, rgb(var(--noite-rgb) / 0.3) 22%, rgb(var(--noite-rgb) / 0) 40%),
+    linear-gradient(270deg, rgb(var(--noite-rgb) / 0.74) 0%, rgb(var(--noite-rgb) / 0.42) 34%, rgb(var(--noite-rgb) / 0) 60%),
+    linear-gradient(90deg, rgb(var(--noite-rgb) / 0.66) 0%, rgb(var(--noite-rgb) / 0.3) 22%, rgb(var(--noite-rgb) / 0) 40%),
     linear-gradient(180deg, rgb(var(--noite-rgb) / 0.66) 0%, rgb(var(--noite-rgb) / 0) 28%),
     linear-gradient(0deg, rgb(var(--noite-rgb) / 0.78) 0%, rgb(var(--noite-rgb) / 0) 42%),
     rgb(var(--noite-rgb) / 0.24);
@@ -29,7 +29,7 @@
 .hero__veu { position: absolute; inset: -8% 0; background: var(--noite); opacity: 0; pointer-events: none; }
 
 /* ── título ── */
-.hero__cima { position: absolute; left: var(--m); top: calc(178 * var(--u)); }
+.hero__cima { position: absolute; right: var(--m); top: calc(178 * var(--u)); text-align: right; }
 .hero__rotulo { font-size: max(12px, calc(12.5 * var(--u))); letter-spacing: 0.38em; color: rgb(var(--claro-rgb) / 0.86); }
 .hero__titulo {
   margin-top: calc(14 * var(--u));
@@ -40,7 +40,7 @@
 .hero__titulo .apagado { color: rgb(var(--claro-rgb) / 0.56); }
 
 /* ── a frase da área e os passos ── */
-.hero__lado { position: absolute; right: var(--m); top: calc(318 * var(--u)); width: calc(268 * var(--u)); }
+.hero__lado { position: absolute; left: var(--m); top: calc(318 * var(--u)); width: calc(268 * var(--u)); }
 .hero__falas { display: grid; }
 .hero__fala {
   grid-area: 1 / 1;
@@ -80,12 +80,13 @@
 /* ── as áreas ── */
 .hero__areas {
   position: absolute;
-  left: var(--m);
+  right: var(--m);
   bottom: calc(46 * var(--u));
   display: flex;
   flex-wrap: nowrap;
   gap: calc(10 * var(--u));
   max-width: calc(100vw - (2 * var(--m)) - 360px);
+  justify-content: flex-end;
 }
 .chip {
   display: inline-grid;
@@ -109,7 +110,7 @@
 /* ── o cartão do sócio ── */
 .hero__socio {
   position: absolute;
-  right: var(--m);
+  left: var(--m);
   bottom: calc(52 * var(--u));
   display: grid;
   width: calc(322 * var(--u));
