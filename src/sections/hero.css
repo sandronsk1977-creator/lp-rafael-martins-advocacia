@@ -112,7 +112,7 @@
 /* ── o cartão do sócio ── */
 .hero__socio {
   position: absolute;
-  left: var(--m);
+  right: var(--m);
   bottom: calc(52 * var(--u));
   display: grid;
   width: calc(322 * var(--u));
