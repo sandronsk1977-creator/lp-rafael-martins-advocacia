@@ -69,8 +69,8 @@
 
 /* ── a foto e o endereço ── */
 .contato__lado { position: relative; }
-.contato__foto { height: calc(430 * var(--su)); margin-right: calc(-1 * var(--sangra)); border-radius: 0 0 0 var(--r-foto); }
-.contato__foto > img { object-position: 30% 50%; }
+.contato__foto { height: auto; margin-right: calc(-1 * var(--sangra)); border-radius: 0 0 0 var(--r-foto); background: transparent; }
+.contato__foto > img { position: relative; top: auto; left: auto; width: 100%; height: auto; object-fit: contain; object-position: center top; }
 .contato__local {
   position: relative;
   z-index: 1;
@@ -115,7 +115,8 @@ html.js:not(.sem-entrada) .contato__local.visto .mapa__pino { opacity: 1; transf
   .contato__grade { display: flex; flex-direction: column; align-items: stretch; gap: 0; }
   .contato__agua { display: none; }
   .contato__lado { order: -1; display: contents; }
-  .contato__foto { order: -2; height: calc(188 * var(--su)); margin: 0 calc(-1 * var(--ms)) 0 calc(48 * var(--su)); }
+  .contato__foto { order: -2; height: auto; margin: 0 calc(-1 * var(--ms)) 0 calc(48 * var(--su)); }
+  .contato__foto > img { position: relative; top: auto; left: auto; width: 100%; height: auto; object-fit: contain; }
   .contato__texto { order: -1; padding-top: calc(40 * var(--su)); }
   .contato .titulo { margin-bottom: calc(20 * var(--su)); }
   .contato__vias { grid-template-columns: 1fr; gap: calc(8 * var(--su)); margin-top: calc(24 * var(--su)); }
