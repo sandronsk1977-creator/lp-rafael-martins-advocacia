@@ -33,7 +33,7 @@
 .hero__rotulo { font-size: max(12px, calc(12.5 * var(--u))); letter-spacing: 0.38em; color: rgb(var(--claro-rgb) / 0.86); }
 .hero__titulo {
   margin-top: calc(14 * var(--u));
-  font: 600 calc(78 * var(--u)) / 0.97 var(--display);
+  font: 600 calc(58 * var(--u)) / 1.0 var(--display);
   letter-spacing: -0.022em;
   text-transform: uppercase;
 }
@@ -184,7 +184,7 @@ html.js:not(.sem-entrada) .hero.entrou .hero__titulo .l > span { transform: none
   }
   .hero__cima, .hero__lado, .hero__areas, .hero__socio { position: relative; left: auto; right: auto; top: auto; bottom: auto; width: auto; max-width: none; }
   .hero__rotulo { font-size: 11px; letter-spacing: 0.32em; }
-  .hero__titulo { margin-top: 12px; font-size: calc(44 * var(--u)); line-height: 1; }
+  .hero__titulo { margin-top: 12px; font-size: calc(34 * var(--u)); line-height: 1.02; }
   .hero__lado { margin-top: 20px; }
   .hero__fala { font-size: 16.5px; line-height: 1.42; max-width: 21em; }
   .hero__passos { margin-top: 20px; max-width: 250px; font-size: 13.5px; }
