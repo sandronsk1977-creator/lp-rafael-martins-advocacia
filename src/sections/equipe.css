@@ -3,8 +3,8 @@
 .equipe { padding-top: 0; }
 .equipe__grade { min-height: calc(700 * var(--su)); padding-top: calc(118 * var(--su)); }
 .equipe__agua { left: calc(50% - 300 * var(--su)); top: calc(24 * var(--su)); }
-.equipe__foto { left: 55.5%; height: calc(640 * var(--su)); }
-.equipe__foto > img { object-position: 50% 22%; }
+.equipe__foto { left: 55.5%; height: calc(720 * var(--su)); }
+.equipe__foto > img { object-position: 50% 8%; }
 .equipe__texto { position: relative; z-index: 1; width: 48%; }
 .equipe .titulo { margin-bottom: calc(30 * var(--su)); }
 .equipe .acoes { margin-top: calc(36 * var(--su)); }
@@ -33,7 +33,7 @@
   .equipe { padding-top: 0; }
   .equipe__grade { display: flex; flex-direction: column; min-height: 0; padding-top: 0; }
   .equipe__agua { display: none; }
-  .equipe__foto { position: relative; left: auto; right: auto; height: calc(380 * var(--su)); margin: 0 calc(-1 * var(--ms)) 0 calc(48 * var(--su)); }
+  .equipe__foto { position: relative; left: auto; right: auto; height: calc(460 * var(--su)); margin: 0 calc(-1 * var(--ms)) 0 calc(48 * var(--su)); }
   .equipe__texto { order: 3; width: auto; margin-top: calc(44 * var(--su)); }
   .equipe .titulo { margin-bottom: calc(22 * var(--su)); }
   .equipe .acoes { margin-top: calc(28 * var(--su)); }
