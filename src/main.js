@@ -12,6 +12,7 @@ import { trilhos } from './motion/trilho.js';
 import { folhas } from './motion/folha.js';
 import { contato } from './motion/contato.js';
 import { interacoes } from './motion/interacoes.js';
+import { consentimento } from './motion/consentimento.js';
 
 const html = document.documentElement;
 window.__tsVivo = true;
@@ -32,6 +33,7 @@ async function iniciar() {
   folhas();
   contato();
   interacoes();
+  consentimento();
 
   // a entrada espera a foto do hero e as fontes; depois de 2,4 s entra do jeito que estiver
   const foto = document.querySelector('.hero__fundo img');

@@ -52,7 +52,29 @@
   <!-- @secao rodape -->
   <!-- @secao menu -->
   <!-- @secao painel -->
+  <div class="cookie-banner" id="cookie-banner" role="dialog" aria-live="polite" aria-label="Preferências de cookies" aria-hidden="true">
+    <div class="cookie-banner__caixa">
+      <p class="cookie-banner__texto">Usamos cookies de análise para entender o uso do site e melhorar sua experiência. Você pode aceitar ou rejeitar.</p>
+      <div class="cookie-banner__acoes">
+        <button type="button" class="cookie-banner__btn cookie-banner__btn--aceitar" id="cookie-aceitar">Aceitar</button>
+        <button type="button" class="cookie-banner__btn cookie-banner__btn--rejeitar" id="cookie-rejeitar">Rejeitar</button>
+      </div>
+    </div>
+  </div>
 
-  <script type="module" src="/src/main.js"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      analytics_storage: 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      wait_for_update: 500
+    });
+    gtag('js', new Date());
+    gtag('config', 'G-WK1DSJHGW5', { anonymize_ip: true, send_page_view: true });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WK1DSJHGW5"></script>  <script type="module" src="/src/main.js"></script>
 </body>
 </html>
