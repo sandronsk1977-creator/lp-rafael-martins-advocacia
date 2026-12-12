@@ -9,7 +9,7 @@
   overflow: hidden;
   overflow: clip;
 }
-.hero__palco { position: absolute; inset: 0; will-change: transform; }
+.hero__palco { position: absolute; inset: 0; width: 100%; height: 100%; will-change: transform; }
 .hero.coberto .hero__palco { visibility: hidden; }
 
 .hero__fundo { position: absolute; inset: 0; }
@@ -179,7 +179,7 @@ html.js:not(.sem-entrada) .hero.entrou .hero__titulo .l > span { transform: none
   .hero__palco { position: relative; inset: auto; display: flex; flex-direction: column; width: 100%; min-height: 100svh; padding: 94px 20px 22px; }
   .hero__fundo { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; }
   .hero__fundo img, .hero__fundo video, .hero__video { position: absolute; inset: 0; width: 100%; height: 100%; min-width: 100%; min-height: 100%; display: block; object-fit: cover; object-position: center center; max-width: none; }
-  .hero__video { opacity: 0.3; }
+  .hero__video { opacity: 0.6; }
   .hero__sombra {
     background:
       linear-gradient(180deg, rgb(var(--noite-rgb) / 0.72) 0%, rgb(var(--noite-rgb) / 0.45) 40%, rgb(var(--noite-rgb) / 0.35) 65%, rgb(var(--noite-rgb) / 0.78) 100%),
