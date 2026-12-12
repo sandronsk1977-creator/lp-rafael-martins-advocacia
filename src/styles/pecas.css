@@ -154,22 +154,22 @@ button.seta:disabled { opacity: 0.32; cursor: default; pointer-events: none; }
 
 /* â”€â”€ vidro â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .vidro {
-  background: rgb(var(--claro-rgb) / 0.66);
-  -webkit-backdrop-filter: blur(22px) saturate(1.25);
-  backdrop-filter: blur(22px) saturate(1.25);
-  border: 1px solid rgb(255 255 255 / 0.46);
-  color: var(--tinta);
-  box-shadow: 0 calc(24 * var(--su)) calc(60 * var(--su)) calc(-28 * var(--su)) rgb(0 0 0 / 0.45);
+  background: rgba(255,255,255,0.78);
+  -webkit-backdrop-filter: blur(18px) saturate(1.1);
+  backdrop-filter: blur(18px) saturate(1.1);
+  border: 1px solid rgba(25,43,69,0.10);
+  color: #192B45;
+  box-shadow: 0 18px 40px rgba(25,43,69,0.08);
 }
 .vidro--escuro {
-  background: rgb(var(--noite-rgb) / 0.56);
-  border-color: rgb(255 255 255 / 0.2);
+  background: rgba(16,28,48,0.72);
+  border-color: rgba(255,255,255,0.16);
   color: var(--claro);
 }
-/* sem backdrop-filter, o vidro fica mais cheio para o texto continuar legÃ­vel */
+/* sem backdrop-filter, o vidro fica mais cheio para o texto continuar legível */
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-  .vidro { background: rgb(var(--claro-rgb) / 0.9); }
-  .vidro--escuro { background: rgb(var(--noite-rgb) / 0.86); }
+  .vidro { background: rgba(255,255,255,0.94); }
+  .vidro--escuro { background: rgba(16,28,48,0.94); }
 }
 
 /* â”€â”€ foto (a moldura recorta; a imagem tem sobra para deslizar com a rolagem) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */

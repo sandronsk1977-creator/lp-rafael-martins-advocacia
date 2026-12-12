@@ -1,6 +1,6 @@
 /* Rodapé. Quando cabe inteiro na tela (.rodape--por-baixo, posta pelo src/motion/gruda.js), ele fica preso ao pé
    da tela por baixo da página, e a última seção sobe e o revela. */
-.rodape { position: relative; z-index: 1; padding: calc(96 * var(--su)) 0 calc(36 * var(--su)); background: var(--bg); color: var(--fg); overflow: clip; }
+.rodape { position: relative; z-index: 1; padding: calc(96 * var(--su)) 0 calc(36 * var(--su)); background: #192B45; color: #FFFFFF; --fg:#FFFFFF; --fg-rgb:255 255 255; --fg-2:#D3D9E2; --fg-3:#AEB8C6; --fio:rgba(255,255,255,0.16); overflow: clip; }
 .rodape.rodape--por-baixo { position: sticky; bottom: 0; z-index: 0; }
 .rodape__agua { right: calc(-150 * var(--su)); bottom: calc(-190 * var(--su)); width: calc(640 * var(--su)); opacity: 0.045; }
 /* a marca do rodapé é um pouco maior que a do topo */

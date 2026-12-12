@@ -75,6 +75,14 @@ main { position: relative; }
   color: var(--fg);
   overflow: clip;
 }
+.secao::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(255,255,255,0.35) 0%, rgba(255,255,255,0) 28%, rgba(25,43,69,0.015) 100%);
+}
+.secao > .caixa { position: relative; z-index: 1; }
 /* camadas (src/motion/gruda.js): a seção prende quando o pé dela chega ao pé da tela e a seguinte sobe por cima.
    --alt é a altura dela, posta pelo JS; sem ele, a seção prende pelo topo. */
 .gruda { position: sticky; top: min(0px, calc(100svh - var(--alt, 100svh))); }

@@ -1,41 +1,51 @@
-/* Tokens da Taveira & SodrÃ©. As cores sÃ£o papÃ©is (papel, tinta, noite, claro, metal), nunca o nome da cor:
-   ?tema= troca a paleta inteira. Duas unidades de desenho:
-   --u   a escala de cena (sÃ³ o hero): 1 px de um quadro de 1440 Ã— 810, acompanha a tela nos dois eixos;
-   --su  a escala de site (todas as outras seÃ§Ãµes): 1 px de verdade a partir de 1280 de largura, sÃ³ encolhe abaixo. */
-
+﻿/* Tokens da Rafael Martins Advocacia. Light Luxury (internas) + Hero preservado. */
 :root {
-  /* paleta "grafite" (padrÃ£o): papel cinza quente, tinta quase preta, selo em bronze */
-  --papel: #e8e5e0; /* fundo das seÃ§Ãµes claras */
-  --papel-2: #f1eeea; /* cartÃ£o claro sobre o papel */
-  --papel-3: #dcd8d2; /* cartÃ£o fundo e ladrilho de Ã­cone */
-  --tinta: #1a1918; /* tÃ­tulos, botÃ£o escuro */
-  --tinta-rgb: 26 25 24;
-  --apoio: #5b5854; /* texto corrido sobre o papel */
-  --cinza: #8c8984; /* a metade apagada dos tÃ­tulos */
-  --noite: #1b1a18; /* fundo das seÃ§Ãµes escuras */
-  --noite-rgb: 27 26 24;
-  --noite-2: #242220; /* cartÃ£o sobre a noite */
-  --claro: #f5f3ef; /* texto sobre a noite */
-  --claro-rgb: 245 243 239;
-  --apoio-noite: #b7b3ac; /* texto corrido sobre a noite */
-  --cinza-noite: #8f8b85; /* a metade apagada dos tÃ­tulos sobre a noite */
-  --metal: #c19b6c; /* o selo e os detalhes */
-  --metal-claro: #e9d5ae;
-  --metal-escuro: #8c6a43;
+  /* Base clara (internas) */
+  --papel: #F2F3F3;
+  --papel-2: #FFFFFF;
+  --papel-3: #E7EBEF;
+  --tinta: #192B45;
+  --tinta-rgb: 25 43 69;
+  --apoio: #667080;
+  --cinza: #7C8695;
+  --noite: #101C30; /* mantido para Hero/elementos escuros pontuais */
+  --noite-rgb: 16 28 48;
+  --noite-2: #192B45;
+  --noite-3: #263B59;
+  --claro: #ffffff;
+  --claro-rgb: 255 255 255;
+  --apoio-noite: #d3d9e2;
+  --cinza-noite: #aeb8c6;
+  --metal: #B89A62;
+  --metal-claro: #D0B783;
+  --metal-escuro: #8f7348;
+  --dourado-rgb: 184 154 98;
+
+  /* aliases */
+  --azul-profundo: #192B45;
+  --azul-institucional: #192B45;
+  --azul-intermediario: #30445F;
+  --dourado: #B89A62;
+  --dourado-suave: #D0B783;
+  --branco: #FFFFFF;
+  --branco-translucido: rgba(255,255,255,0.72);
+  --borda-translucida: rgba(25,43,69,0.10);
+  --borda-dourada: rgba(184,154,98,0.35);
+  --sombra-suave: 0 18px 50px rgba(25,43,69,0.08);
+  --vidro-bg: rgba(255,255,255,0.78);
+  --vidro-bg-forte: rgba(255,255,255,0.92);
 
   --u: min(calc(100vw / 1440), calc(100svh / 810), 1.5px);
   --su: min(1px, calc(100vw / 1280));
-  --m: calc(52 * var(--u)); /* margem lateral do hero */
-  --ms: max(24px, calc(80 * var(--su))); /* margem lateral das seÃ§Ãµes */
-  --largura: 1280px; /* teto do conteÃºdo */
-  --folga: calc(150 * var(--su)); /* respiro entre seÃ§Ãµes */
-  /* a distÃ¢ncia da caixa atÃ© a borda da tela: Ã© o quanto as fotos sangram para a direita */
+  --m: calc(52 * var(--u));
+  --ms: max(24px, calc(80 * var(--su)));
+  --largura: 1280px;
+  --folga: calc(150 * var(--su));
   --sangra: max(var(--ms), calc((100vw - var(--largura)) / 2));
 
   --display: 'Red Hat Display Variable', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif;
   --texto: 'Red Hat Text Variable', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif;
 
-  /* tamanhos da escala de site (docs: tÃ­tulo 56â€“64, corpo 16â€“18, rÃ³tulo 12â€“14) */
   --t-titulo: calc(60 * var(--su));
   --t-sub: calc(21 * var(--su));
   --t-corpo: calc(17 * var(--su));
@@ -47,7 +57,6 @@
   --r-cartao: calc(20 * var(--su));
   --r-peca: calc(14 * var(--su));
 
-  /* curvas e tempos da casa (os mesmos do motion, em CSS) */
   --sai: cubic-bezier(0.22, 1, 0.36, 1);
   --vai: cubic-bezier(0.65, 0, 0.35, 1);
   --mola: cubic-bezier(0.34, 1.45, 0.64, 1);
@@ -56,46 +65,44 @@
   --dur-l: 1.05s;
 }
 
-/* "marinho": azul-noite com papel frio e o mesmo bronze */
 html[data-tema='marinho'] {
-  --papel: #e6e8ea;
-  --papel-2: #f0f2f3;
-  --papel-3: #d8dce0;
-  --tinta: #111a26;
-  --tinta-rgb: 17 26 38;
-  --apoio: #4d5764;
-  --cinza: #828b96;
-  --noite: #0f1824;
-  --noite-rgb: 15 24 36;
-  --noite-2: #182332;
-  --claro: #f2f4f6;
-  --claro-rgb: 242 244 246;
-  --apoio-noite: #adb6c1;
-  --cinza-noite: #7f8996;
-  --metal: #c8a878;
-  --metal-claro: #ecd9b4;
-  --metal-escuro: #94734a;
+  --papel: #F2F3F3;
+  --papel-2: #FFFFFF;
+  --papel-3: #E7EBEF;
+  --tinta: #192B45;
+  --tinta-rgb: 25 43 69;
+  --apoio: #667080;
+  --cinza: #7C8695;
+  --noite: #101C30;
+  --noite-rgb: 16 28 48;
+  --noite-2: #192B45;
+  --noite-3: #263B59;
+  --claro: #ffffff;
+  --claro-rgb: 255 255 255;
+  --metal: #B89A62;
+  --metal-claro: #D0B783;
+  --metal-escuro: #8f7348;
+  --dourado-rgb: 184 154 98;
 }
 
-/* "oliva": verde fechado com papel de linho e metal mais dourado */
 html[data-tema='oliva'] {
-  --papel: #e9e7de;
-  --papel-2: #f2f0e8;
-  --papel-3: #dbd9cd;
-  --tinta: #171b16;
-  --tinta-rgb: 23 27 22;
-  --apoio: #54594f;
-  --cinza: #878b7f;
+  --papel: #F3F4F2;
+  --papel-2: #FFFFFF;
+  --papel-3: #ECEFEC;
+  --tinta: #243026;
+  --tinta-rgb: 36 48 38;
+  --apoio: #657065;
+  --cinza: #7d887d;
   --noite: #161b16;
   --noite-rgb: 22 27 22;
   --noite-2: #1f251f;
-  --claro: #f3f3ec;
-  --claro-rgb: 243 243 236;
-  --apoio-noite: #b3b7aa;
-  --cinza-noite: #868b7e;
-  --metal: #c6a765;
-  --metal-claro: #ecdba6;
-  --metal-escuro: #8f7340;
+  --noite-3: #2a332a;
+  --claro: #ffffff;
+  --claro-rgb: 255 255 255;
+  --metal: #B89A62;
+  --metal-claro: #D0B783;
+  --metal-escuro: #8f7348;
+  --dourado-rgb: 184 154 98;
 }
 
 @media (max-width: 899px) {
@@ -116,25 +123,24 @@ html[data-tema='oliva'] {
   }
 }
 
-/* superfÃ­cies: cada uma diz a cor do texto, do texto de apoio, da metade apagada dos tÃ­tulos e dos fios */
+/* superficies - light luxury */
 .s-papel {
-  --fg: var(--tinta);
-  --fg-rgb: var(--tinta-rgb);
-  --fg-2: var(--apoio);
-  --fg-3: var(--cinza);
-  --fio: rgb(var(--tinta-rgb) / 0.14);
-  --bg: var(--papel);
-  --cartao: var(--papel-2);
-  --sobre-fg: var(--claro); /* o texto do botÃ£o cheio */
+  --fg: #192B45;
+  --fg-rgb: 25 43 69;
+  --fg-2: #667080;
+  --fg-3: #7C8695;
+  --fio: rgba(25,43,69,0.12);
+  --bg: #F2F3F3;
+  --cartao: #FFFFFF;
+  --sobre-fg: #FFFFFF;
 }
 .s-noite {
-  --fg: var(--claro);
-  --fg-rgb: var(--claro-rgb);
-  --fg-2: var(--apoio-noite);
-  --fg-3: var(--cinza-noite);
-  --fio: rgb(var(--claro-rgb) / 0.16);
-  --bg: var(--noite);
-  --cartao: var(--noite-2);
-  --sobre-fg: var(--tinta);
+  --fg: #192B45;
+  --fg-rgb: 25 43 69;
+  --fg-2: #667080;
+  --fg-3: #7C8695;
+  --fio: rgba(25,43,69,0.12);
+  --bg: #EAF0F5;
+  --cartao: #FFFFFF;
+  --sobre-fg: #FFFFFF;
 }
-

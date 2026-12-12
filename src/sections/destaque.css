@@ -1,4 +1,5 @@
 /* Área em destaque */
+.destaque { background: #FFFFFF; }
 .destaque__grade {
   display: grid;
   grid-template-columns: calc(470 * var(--su)) minmax(0, 1fr);
@@ -46,19 +47,22 @@
   width: calc(64 * var(--su));
   height: calc(64 * var(--su));
   border-radius: var(--r-peca);
-  background: var(--papel-3);
-  color: var(--tinta);
+  background: #FFFFFF;
+  border: 1px solid rgba(25,43,69,0.08);
+  color: #B89A62;
+  box-shadow: 0 8px 24px rgba(25,43,69,0.05);
 }
 .destaque__ladrilho .ic { width: calc(28 * var(--su)); height: calc(28 * var(--su)); }
-.destaque__pontos h3 { font: 500 calc(18 * var(--su)) / 1.25 var(--texto); letter-spacing: -0.01em; color: var(--fg); }
-.destaque__pontos p { margin-top: calc(7 * var(--su)); font-size: var(--t-menor); line-height: 1.45; color: var(--fg-2); }
+.destaque__pontos h3 { font: 500 calc(18 * var(--su)) / 1.25 var(--texto); letter-spacing: -0.01em; color: #192B45; }
+.destaque__pontos p { margin-top: calc(7 * var(--su)); font-size: var(--t-menor); line-height: 1.45; color: #667080; }
 
 @media (max-width: 1099px) and (min-width: 900px) {
   .destaque__pontos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: calc(32 * var(--su)) 0; }
   .destaque__pontos li:nth-child(3) { padding-left: 0; border-left: 0; }
 }
 @media (max-width: 899px) {
-  .destaque__grade { grid-template-columns: 1fr; gap: calc(32 * var(--su)); }
+  .destaque { background: #FFFFFF; }
+.destaque__grade { grid-template-columns: 1fr; gap: calc(32 * var(--su)); }
   .destaque .titulo { margin-bottom: calc(22 * var(--su)); }
   .destaque .acoes { margin-top: calc(28 * var(--su)); }
   .destaque__quadro { height: auto; }
@@ -71,7 +75,7 @@
     margin: calc(-44 * var(--su)) 0 0 calc(12 * var(--su));
     margin-right: calc(12 * var(--su));
     padding: calc(4 * var(--su)) calc(22 * var(--su));
-    background: rgb(var(--noite-rgb) / 0.88);
+    background: rgba(16,28,48,0.84); border: 1px solid rgba(255,255,255,0.12);
   }
   .destaque__prazos li { grid-template-columns: 1fr auto; align-items: center; gap: calc(14 * var(--su)); padding: calc(16 * var(--su)) 0; }
   .destaque__prazos li > .rotulo { max-width: 14em; white-space: normal; line-height: 1.6; text-wrap: balance; }

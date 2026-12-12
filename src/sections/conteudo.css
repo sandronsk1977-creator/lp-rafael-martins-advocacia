@@ -1,5 +1,5 @@
 /* Conteúdo */
-.conteudo { padding-top: 0; }
+.conteudo { padding-top: 0; background: linear-gradient(180deg, #EEF3F7 0%, #F4F7F9 100%); }
 .conteudo__grade { padding-top: calc(104 * var(--su)); }
 .conteudo__agua { left: calc(50% - 310 * var(--su)); top: calc(20 * var(--su)); }
 .conteudo__foto { left: 56%; height: calc(470 * var(--su)); }
@@ -14,9 +14,11 @@
   display: flex;
   flex-direction: column;
   border-radius: var(--r-peca);
-  background: var(--cartao);
+  background: #FFFFFF;
+  border: 1px solid rgba(25,43,69,0.08);
+  box-shadow: 0 10px 28px rgba(25,43,69,0.05);
   overflow: hidden;
-  transition: background-color var(--dur-m) var(--sai), box-shadow var(--dur-m) var(--sai);
+  transition: background-color var(--dur-m) var(--sai), box-shadow var(--dur-m) var(--sai), border-color var(--dur-m) var(--sai), transform var(--dur-m) var(--sai);
 }
 .artigo__foto { height: calc(116 * var(--su)); }
 .artigo__foto > img { top: 0; height: 100%; transition: transform 1.2s var(--sai); }
@@ -30,16 +32,16 @@
 .artigo__seta { width: calc(36 * var(--su)); height: calc(36 * var(--su)); }
 .artigo__seta .seta__ic { width: calc(16 * var(--su)); height: calc(16 * var(--su)); }
 
-:where(html:not(.toque):not(.rolando)) .artigo:hover { background: #fff; box-shadow: 0 calc(22 * var(--su)) calc(44 * var(--su)) calc(-26 * var(--su)) rgb(var(--tinta-rgb) / 0.4); }
+:where(html:not(.toque):not(.rolando)) .artigo:hover { background: #FFFFFF; box-shadow: 0 18px 40px rgba(25,43,69,0.10); border-color: rgba(184,154,98,0.32); transform: translateY(-2px); }
 :where(html:not(.toque):not(.rolando)) .artigo:hover .artigo__foto > img { transform: scale(1.07); }
-.artigo:has(.artigo__abre:active), .artigo:has(.artigo__abre.tocado) { background: #fff; }
+.artigo:has(.artigo__abre:active), .artigo:has(.artigo__abre.tocado) { background: #FBFCFD; }
 .artigo:has(.artigo__abre:active) .artigo__seta, .artigo:has(.artigo__abre.tocado) .artigo__seta { transform: scale(0.92); background: var(--fg); color: var(--bg); border-color: var(--fg); }
 
 @media (max-width: 1099px) and (min-width: 900px) {
   .conteudo__lista { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 899px) {
-  .conteudo { padding-top: 0; }
+  .conteudo { padding-top: 0; background: linear-gradient(180deg, #EEF3F7 0%, #F4F7F9 100%); }
   .conteudo__grade { display: flex; flex-direction: column; padding-top: 0; }
   .conteudo__agua { display: none; }
   .conteudo__foto { position: relative; left: auto; height: calc(250 * var(--su)); margin: 0 calc(-1 * var(--ms)) 0 calc(48 * var(--su)); }
