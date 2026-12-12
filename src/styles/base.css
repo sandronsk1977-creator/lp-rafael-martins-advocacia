@@ -52,7 +52,6 @@ html { scrollbar-width: thin; scrollbar-color: var(--metal) rgb(var(--noite-rgb)
   background-clip: padding-box;
 }
 ::-webkit-scrollbar-corner { background: transparent; }
-
 .desenhos { position: absolute; width: 0; height: 0; overflow: hidden; }
 .so-leitor {
   position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden;
