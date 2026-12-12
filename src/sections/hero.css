@@ -1,9 +1,12 @@
 /* Hero: a primeira tela, na escala de cena (--u). Fica preso ao topo enquanto a se├º├úo seguinte sobe por cima dele;
    nessa passagem o palco sobe devagar e escurece (src/motion/hero.js). */
 .hero {
-  z-index: 1; /* por cima do rodap├®, que fica preso por baixo da p├ígina; as se├º├Áes seguintes v├¬m depois e cobrem o hero */
+  position: relative;
+  z-index: 1; /* por cima do rodapé/reveal */
+  width: 100%;
+  max-width: none;
   height: 100svh;
-  min-height: calc(600 * var(--u));
+  min-height: 100vh;
   background: var(--noite);
   color: var(--claro);
   overflow: hidden;
@@ -12,18 +15,18 @@
 .hero__palco { position: absolute; inset: 0; width: 100%; height: 100%; will-change: transform; }
 .hero.coberto .hero__palco { visibility: hidden; }
 
-.hero__fundo { position: absolute; inset: 0; }
-.hero__fundo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+.hero__fundo { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; overflow: hidden; }
+.hero__fundo img, .hero__fundo video, .hero__video { position: absolute; inset: 0; width: 100%; height: 100%; min-width: 100%; min-height: 100%; max-width: none; display: block; object-fit: cover; object-position: center center; }
+.hero__video { opacity: 0.7; }
 /* a sombra que deixa o texto leg├¡vel: escura ├á esquerda (t├¡tulo), no alto (topo) e no p├® (├íreas e cart├úo) */
 .hero__sombra {
   position: absolute;
   inset: 0;
+  z-index: 1;
+  pointer-events: none;
   background:
-    linear-gradient(270deg, rgb(var(--noite-rgb) / 0.48) 0%, rgb(var(--noite-rgb) / 0.22) 34%, rgb(var(--noite-rgb) / 0) 60%),
-    linear-gradient(90deg, rgb(var(--noite-rgb) / 0.30) 0%, rgb(var(--noite-rgb) / 0.12) 22%, rgb(var(--noite-rgb) / 0) 40%),
-    linear-gradient(180deg, rgb(var(--noite-rgb) / 0.35) 0%, rgb(var(--noite-rgb) / 0) 28%),
-    linear-gradient(0deg, rgb(var(--noite-rgb) / 0.48) 0%, rgb(var(--noite-rgb) / 0) 42%),
-    rgb(var(--noite-rgb) / 0.10);
+    linear-gradient(180deg, rgb(var(--noite-rgb) / 0.18) 0%, rgb(var(--noite-rgb) / 0.04) 28%, rgb(var(--noite-rgb) / 0.06) 58%, rgb(var(--noite-rgb) / 0.30) 100%),
+    linear-gradient(90deg, rgb(var(--noite-rgb) / 0.08) 0%, rgb(var(--noite-rgb) / 0.00) 42%, rgb(var(--noite-rgb) / 0.05) 72%, rgb(var(--noite-rgb) / 0.12) 100%);
 }
 /* o v├®u que escurece o hero enquanto a se├º├úo seguinte o cobre (a opacidade vem do JS) */
 .hero__veu { position: absolute; inset: -8% 0; background: var(--noite); opacity: 0; pointer-events: none; z-index: 1; }
@@ -179,11 +182,11 @@ html.js:not(.sem-entrada) .hero.entrou .hero__titulo .l > span { transform: none
   .hero__palco { position: relative; inset: auto; display: flex; flex-direction: column; width: 100%; min-height: 100svh; padding: 94px 20px 22px; }
   .hero__fundo { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; }
   .hero__fundo img, .hero__fundo video, .hero__video { position: absolute; inset: 0; width: 100%; height: 100%; min-width: 100%; min-height: 100%; display: block; object-fit: cover; object-position: center center; max-width: none; }
-  .hero__video { opacity: 0.6; }
+  .hero__video { opacity: 0.7; }
   .hero__sombra {
     background:
-      linear-gradient(180deg, rgb(var(--noite-rgb) / 0.72) 0%, rgb(var(--noite-rgb) / 0.45) 40%, rgb(var(--noite-rgb) / 0.35) 65%, rgb(var(--noite-rgb) / 0.78) 100%),
-      rgb(var(--noite-rgb) / 0.12);
+      linear-gradient(180deg, rgb(var(--noite-rgb) / 0.50) 0%, rgb(var(--noite-rgb) / 0.24) 40%, rgb(var(--noite-rgb) / 0.22) 65%, rgb(var(--noite-rgb) / 0.58) 100%),
+      rgb(var(--noite-rgb) / 0.06);
   }
   .hero__veu { inset: 0; z-index: 1; }
   .hero__cima, .hero__lado, .hero__areas, .hero__socio { position: relative; left: auto; right: auto; top: auto; bottom: auto; width: auto; max-width: none; z-index: 2; }
