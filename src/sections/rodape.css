@@ -52,6 +52,41 @@
 .rodape__pe { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: calc(18 * var(--su)); padding-top: calc(28 * var(--su)); border-top: 1px solid var(--fio); font-size: calc(13 * var(--su)); color: var(--fg-3); text-align: center; }
 .rodape__legal { display: grid; gap: calc(10 * var(--su)); max-width: 100%; line-height: 1.75; justify-items: center; }
 .rodape__aviso { color: var(--fg-4, var(--fg-3)); opacity: .9; white-space: nowrap; }
+.rodape__politicas { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 14px; margin-top: calc(8 * var(--su)); }
+.rodape__politica { max-width: 860px; }
+.rodape__politica[open] { flex-basis: 100%; display: flex; flex-direction: column; align-items: center; }
+.rodape__politica[open] .rodape__politica-txt { width: min(100%, 860px); }
+.rodape__politica-btn {
+  list-style: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: 1px solid rgb(var(--claro-rgb) / 0.22);
+  background: rgb(var(--claro-rgb) / 0.03);
+  color: rgb(var(--claro-rgb) / 0.86);
+  font: 500 12px/1.2 var(--texto);
+  letter-spacing: 0.02em;
+  transition: background-color .25s var(--sai), border-color .25s var(--sai), color .25s var(--sai), transform .2s var(--sai);
+}
+.rodape__politica-btn::-webkit-details-marker { display: none; }
+.rodape__politica-btn::marker { content: ""; }
+.rodape__politica-btn:hover { background: rgb(var(--claro-rgb) / 0.08); border-color: rgb(var(--claro-rgb) / 0.38); color: var(--claro); }
+.rodape__politica[open] .rodape__politica-btn { background: rgb(var(--claro-rgb) / 0.1); border-color: var(--metal); color: var(--claro); }
+.rodape__politica-txt {
+  margin-top: 10px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid rgb(var(--claro-rgb) / 0.12);
+  background: rgb(255 255 255 / 0.03);
+  color: rgb(var(--claro-rgb) / 0.78);
+  font-size: 13px;
+  line-height: 1.75;
+  text-align: left;
+}
+.rodape__politica-txt p { margin: 0; }
 .rodape__credito { margin-top: calc(4 * var(--su)); font-size: calc(12 * var(--su)); color: var(--fg-3); }
 .rodape__credito a { color: #c19b6c; text-decoration: none; border-bottom: 1px solid rgba(193,155,108,.35); padding-bottom: 2px; transition: color .25s var(--sai), border-color .25s var(--sai); }
 .rodape__credito a:hover { color: #e9d5ae; border-color: rgba(233,213,174,.7); }
